@@ -1,0 +1,26 @@
+body{
+  font-size: 1.5em;
+  margin: 0;
+  padding: 0;
+  background-color: #f1f1f1;
+  text-align: center;
+}
+input{
+  font-size: 1.5em;
+  padding: 5px;
+  margin-bottom: 30px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+/* .notice{
+color: #ff0000;
+} */
+ button{
+  font-size: 1.5em;
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+ }
